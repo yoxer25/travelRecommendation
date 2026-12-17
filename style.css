@@ -380,3 +380,73 @@ a {
         grid-template-columns: 1fr;
     }
 }
+
+.contact-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    align-items: start;
+}
+
+.contact-info {
+    background: #fff;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.contact-info h3 {
+    margin-bottom: 1.5rem;
+    color: #1a1a2e;
+}
+
+.contact-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    margin-bottom: 1.2rem;
+}
+
+.contact-item i {
+    font-size: 1.3rem;
+    color: #e94560;
+    margin-top: 0.2rem;
+}
+
+.contact-item strong {
+    display: block;
+    color: #1a1a2e;
+    margin-bottom: 0.2rem;
+}
+
+.contact-item a {
+    color: #e94560;
+    text-decoration: none;
+}
+
+.contact-item p {
+    font-size: 0.9rem;
+    color: #666;
+}
+
+.contact-social {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+.contact-social a {
+    font-size: 1.4rem;
+    color: #555;
+    transition: color 0.3s;
+}
+
+.contact-social a:hover {
+    color: #e94560;
+}
+
+@media (max-width: 768px) {
+    .contact-layout {
+        grid-template-columns: 1fr;
+    }
+}

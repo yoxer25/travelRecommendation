@@ -9,40 +9,79 @@
 </head>
 <body>
 
-    <!-- Barra de navegación sin búsqueda -->
     <header class="site-header">
         <div class="logo">
             <i class="fas fa-compass"></i>
             <span>Wanderly</span>
         </div>
         <nav class="main-nav">
-            <a href="travel_recommendation.html">Inicio</a>
+            <a href="index.html">Inicio</a>
             <a href="about_us.html">Sobre Nosotros</a>
             <a href="contact_us.html">Contáctanos</a>
         </nav>
     </header>
 
-    <!-- Tarea 5: Contáctanos -->
     <section class="contact-section">
         <h1>Contáctanos</h1>
         <p>¿Tienes preguntas o sugerencias? Escríbenos y te responderemos a la brevedad.</p>
 
-        <form id="contactForm" class="contact-form">
-            <div class="form-group">
-                <label for="name">Nombre</label>
-                <input type="text" id="name" name="name" placeholder="Tu nombre" required>
+        <div class="contact-layout">
+            <!-- Información de contacto -->
+            <div class="contact-info">
+                <h3>Información de Contacto</h3>
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <strong>Email</strong>
+                        <a href="mailto:hola@wanderly.com">hola@wanderly.com</a>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <div>
+                        <strong>Teléfono</strong>
+                        <a href="tel:+15551234567">+1 (555) 123-4567</a>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <strong>Dirección</strong>
+                        <p>123 Travel Street, Suite 456<br>San Francisco, CA 94102</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-clock"></i>
+                    <div>
+                        <strong>Horario</strong>
+                        <p>Lun – Vie: 9:00 AM – 6:00 PM<br>Sábado: 10:00 AM – 2:00 PM</p>
+                    </div>
+                </div>
+                <div class="contact-social">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                </div>
             </div>
-            <div class="form-group">
-                <label for="email">Correo electrónico</label>
-                <input type="email" id="email" name="email" placeholder="tu@email.com" required>
-            </div>
-            <div class="form-group">
-                <label for="message">Mensaje</label>
-                <textarea id="message" name="message" rows="6" placeholder="Escribe tu mensaje aquí..." required></textarea>
-            </div>
-            <button type="submit" class="btn-submit">Enviar</button>
-            <p id="formMessage" class="form-message"></p>
-        </form>
+
+            <!-- Formulario -->
+            <form id="contactForm" class="contact-form">
+                <div class="form-group">
+                    <label for="name">Nombre</label>
+                    <input type="text" id="name" name="name" placeholder="Tu nombre" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Correo electrónico</label>
+                    <input type="email" id="email" name="email" placeholder="tu@email.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Mensaje</label>
+                    <textarea id="message" name="message" rows="6" placeholder="Escribe tu mensaje aquí..." required></textarea>
+                </div>
+                <button type="submit" class="btn-submit">Enviar</button>
+                <p id="formMessage" class="form-message"></p>
+            </form>
+        </div>
     </section>
 
     <footer class="site-footer">
