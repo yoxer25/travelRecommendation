@@ -24,25 +24,25 @@ function normalizeKeyword(keyword) {
 }
 
 function findRecommendations(keyword) {
-    const normalized = normalizeKeyword(keyword);
+    const normalized = keyword.trim().toLowerCase();
+    console.log('Buscando:', JSON.stringify(normalized)); // para depurar
 
     if (!travelData) {
         return { type: 'error', message: 'No se pudieron cargar los datos.' };
     }
 
-    // Buscar playas: "playa", "playas", "beach", "beaches"
-    if (normalized === 'playa' || normalized === 'playas' || normalized === 'beach' || normalized === 'beaches') {
+    // Playas
+    if (normalized.includes('playa') || normalized.includes('beach')) {
         return { type: 'beaches', results: travelData.beaches };
     }
 
-    // Buscar templos: "templo", "templos", "temple", "temples"
-    if (normalized === 'templo' || normalized === 'templos' || normalized === 'temple' || normalized === 'temples') {
+    // Templos
+    if (normalized.includes('templo') || normalized.includes('temple')) {
         return { type: 'temples', results: travelData.temples };
     }
 
-    // Buscar países: "país", "países", "country", "countries"
-    if (normalized === 'país' || normalized === 'países' || normalized === 'pais' || normalized === 'paisses' || normalized === 'country' || normalized === 'countries') {
-        // Mostrar todas las ciudades de todos los países
+    // Países (genérico)
+    if (normalized.includes('pa') && (normalized.includes('s') || normalized.includes('í') || normalized.includes('i'))) {
         const allCities = [];
         travelData.countries.forEach(country => {
             country.cities.forEach(city => {
@@ -52,7 +52,7 @@ function findRecommendations(keyword) {
         return { type: 'countries', results: allCities };
     }
 
-    // Buscar por nombre de país específico
+    // País específico (Australia, Japan, Brazil)
     const country = travelData.countries.find(
         c => c.name.toLowerCase() === normalized
     );
@@ -60,8 +60,11 @@ function findRecommendations(keyword) {
         return { type: 'country', results: country.cities, countryName: country.name };
     }
 
-    return { type: 'none', message: 'No se encontraron resultados para "' + keyword + '". Prueba con: playa, templo, país, Australia, Japan o Brazil.' };
-}
+    return {
+        type: 'none',
+        message: 'No se encontraron resultados para "' + keyword + '". Prueba: playa, templo, país, Australia, Japan, Brazil.'
+    };
+}   
 
 // ============ RENDERIZAR RESULTADOS ============
 function renderResults(data) {
