@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wanderly - Recomendaciones de Viajes</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Tarea 2: Barra de Navegación -->
+    <header class="site-header">
+        <div class="logo">
+            <i class="fas fa-compass"></i>
+            <span>Wanderly</span>
+        </div>
+        <nav class="main-nav">
+            <a href="travel_recommendation.html">Inicio</a>
+            <a href="about_us.html">Sobre Nosotros</a>
+            <a href="contact_us.html">Contáctanos</a>
+        </nav>
+        <div class="search-container">
+            <input type="text" id="searchInput" placeholder="Buscar: playa, templo, país...">
+            <button id="searchBtn" class="btn-search">Buscar</button>
+            <button id="resetBtn" class="btn-reset">Restablecer</button>
+        </div>
+    </header>
+
+    <!-- Tarea 3: Página de Inicio -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Descubre tu próximo destino</h1>
+            <p>En Wanderly te ayudamos a encontrar el viaje perfecto. Busca por playas, templos o países y descubre recomendaciones personalizadas para tu próxima aventura.</p>
+        </div>
+        <div class="hero-social">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+        </div>
+    </section>
+
+    <!-- Tareas 6-8: Sección de Resultados -->
+    <section id="results" class="results-section">
+        <h2 id="resultsTitle"></h2>
+        <div id="resultsGrid" class="results-grid"></div>
+    </section>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 Wanderly. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="travel_recommendation.js"></script>
+</body>
+</html>   

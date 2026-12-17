@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wanderly - Contáctanos</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Barra de navegación sin búsqueda -->
+    <header class="site-header">
+        <div class="logo">
+            <i class="fas fa-compass"></i>
+            <span>Wanderly</span>
+        </div>
+        <nav class="main-nav">
+            <a href="travel_recommendation.html">Inicio</a>
+            <a href="about_us.html">Sobre Nosotros</a>
+            <a href="contact_us.html">Contáctanos</a>
+        </nav>
+    </header>
+
+    <!-- Tarea 5: Contáctanos -->
+    <section class="contact-section">
+        <h1>Contáctanos</h1>
+        <p>¿Tienes preguntas o sugerencias? Escríbenos y te responderemos a la brevedad.</p>
+
+        <form id="contactForm" class="contact-form">
+            <div class="form-group">
+                <label for="name">Nombre</label>
+                <input type="text" id="name" name="name" placeholder="Tu nombre" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Correo electrónico</label>
+                <input type="email" id="email" name="email" placeholder="tu@email.com" required>
+            </div>
+            <div class="form-group">
+                <label for="message">Mensaje</label>
+                <textarea id="message" name="message" rows="6" placeholder="Escribe tu mensaje aquí..." required></textarea>
+            </div>
+            <button type="submit" class="btn-submit">Enviar</button>
+            <p id="formMessage" class="form-message"></p>
+        </form>
+    </section>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 Wanderly. Todos los derechos reservados.</p>
+    </footer>
+
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            document.getElementById('formMessage').textContent = '¡Gracias por tu mensaje! Te responderemos pronto.';
+            this.reset();
+        });
+    </script>
+</body>
+</html>
